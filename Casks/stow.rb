@@ -1,6 +1,6 @@
 cask "stow" do
-  version "0.1.13"
-  sha256 "c9b0c7d8950de2614a73580bab45fba1dd23cdba7cdbbf31a4b1b8e332216f22"
+  version "0.1.14"
+  sha256 "ac3d0a87c7f5c580127903ca3cd8693ed1e58f97e1866bbf29f5fd49db3db591"
 
   url "https://github.com/Beastry/stow/releases/download/v#{version}/Stow-#{version}.dmg"
   name "Stow"
