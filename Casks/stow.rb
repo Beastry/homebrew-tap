@@ -1,6 +1,6 @@
 cask "stow" do
-  version "0.1.19"
-  sha256 "77c74e0b83ab05a004c98f065c994b1b7250091219c190d6870968e52e42a0b6"
+  version "0.1.20"
+  sha256 "a43e8846ed8c9e30ab092363a860485d5917fb86ad467b69e1f7fdc75365bf57"
 
   url "https://github.com/Beastry/stow/releases/download/v#{version}/Stow-#{version}.dmg"
   name "Stow"
@@ -18,7 +18,8 @@ cask "stow" do
 
   app "Stow.app"
 
-  # The menu-bar Tray agent (#393) runs from inside Stow.app while Stow itself is quit.
+  # Stow 0.1.16–0.1.19 kept the Tray in a menu-bar helper that ran on after Stow quit (#393).
+  # Stow no longer has it (#440), but one an update left running, and its containers, may remain.
   uninstall quit: [
     "app.stow.Stow",
     "app.stow.Stow.TrayAgent",
